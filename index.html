@@ -1318,7 +1318,18 @@
       font-size: .98rem;
       font-weight: 700;
       margin-bottom: 8px;
+      animation: infiniteZoom 2s ease infinite;
     }
+
+    @keyframes infiniteZoom {
+      0%,100% {
+        transform: scale(1);
+      }
+      50%{
+        transform: scale(0.95);
+      }
+    }
+    
 
     /* Scrollable inner wrapper — lets each card hold a cover image +
        full description without growing the card itself. The card
@@ -1591,7 +1602,7 @@
             </div>
           </div>
           <div>
-            <a href="file/Thamil Alagan R.pdf" target="_blank" class="btn-p">Resume</a>
+            <a href="file/thamil-alagan-FullStack-web-developer-resume.pdf" target="_blank" class="btn-p">Resume</a>
           </div>
         </div>
       </div>
@@ -1850,13 +1861,47 @@
       <div class="cf-carousel" id="cfCarousel">
         <div class="cf-stage" id="cfStage">
 
+          <!-- Movie App -->
+          <div class="cf-card">
+            <div class="cf-card-body">
+              <img class="fp-card-cover" src="img/thamil_cinema.png" alt="Movie App preview" />
+              
+              <div class="fp-card-icon">🎬</div>
+              
+              <div class="fp-card-type">Full-Stack App</div>
+              <div class="fp-card-title">
+              <a href="https://thamil-movie-app.vercel.app/" style="text-decoration: none; color: white;" target="_blank">
+                Movie App ↗
+              </a>  
+              </div>
+              <p class="fp-card-desc">Movie discovery app with search, category filters, and detailed pages for cast
+                and trailer info via the TMDB API.</p>
+              <div class="fp-tags">
+                <span class="fp-tag">React.js</span>
+                <span class="fp-tag">Javascript</span>
+                <span class="fp-tag">Node.js</span>
+                <span class="fp-tag">Express</span>
+                <span class="fp-tag">TMDB API</span>
+              </div>
+              <div class="fp-btns">
+                <!-- <a href="https://github.com" target="_blank" class="fp-btn-gh">⌥ GitHub</a> -->
+                <a href="https://thamil-movie-app.vercel.app/" target="_blank" class="fp-btn-demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </div>
+
           <!-- Weather App -->
           <div class="cf-card">
             <div class="cf-card-body">
-              <!-- <img class="fp-card-cover" src="img/weather-app-cover.jpg" alt="Weather App preview" /> -->
+              <img class="fp-card-cover" src="img/SkyPulse_weather.png" alt="Weather App preview" />
               <div class="fp-card-icon">🌤️</div>
               <div class="fp-card-type">Full-Stack App</div>
-              <div class="fp-card-title">Weather App</div>
+              <div class="fp-card-title">
+              <a href="https://weather-app-hazel-three-34.vercel.app/" style="text-decoration: none; color: white;" target="_blank">
+                Weather App ↗
+              </a>
+              
+              </div>
               <p class="fp-card-desc">Real-time weather data with geolocation support, presented through a clean,
                 responsive interface backed by a secure API proxy.</p>
               <div class="fp-tags">
@@ -1865,40 +1910,24 @@
                 <span class="fp-tag">REST API</span>
               </div>
               <div class="fp-btns">
-                <a href="https://github.com" target="_blank" class="fp-btn-gh">⌥ GitHub</a>
+                <!-- <a href="https://github.com" target="_blank" class="fp-btn-gh">⌥ GitHub</a> -->
                 <a href="https://weather-app-hazel-three-34.vercel.app/" target="_blank" class="fp-btn-demo">↗ Live Demo</a>
               </div>
             </div>
           </div>
 
-          <!-- Movie App -->
-          <div class="cf-card">
-            <div class="cf-card-body">
-              <!-- <img class="fp-card-cover" src="img/movie-app-cover.jpg" alt="Movie App preview" /> -->
-              <div class="fp-card-icon">🎬</div>
-              <div class="fp-card-type">Full-Stack App</div>
-              <div class="fp-card-title">Movie App</div>
-              <p class="fp-card-desc">Movie discovery app with search, category filters, and detailed pages for cast
-                and trailer info via the TMDB API.</p>
-              <div class="fp-tags">
-                <span class="fp-tag">React.js</span>
-                <span class="fp-tag">Node.js</span>
-                <span class="fp-tag">TMDB API</span>
-              </div>
-              <div class="fp-btns">
-                <a href="https://github.com" target="_blank" class="fp-btn-gh">⌥ GitHub</a>
-                <a href="https://thamil-movie-app.vercel.app/" target="_blank" class="fp-btn-demo">↗ Live Demo</a>
-              </div>
-            </div>
-          </div>
 
           <!-- JWT Auth App -->
           <div class="cf-card">
             <div class="cf-card-body">
-              <!-- <img class="fp-card-cover" src="img/jwt-auth-cover.jpg" alt="JWT Authentication System preview" /> -->
+              <img class="fp-card-cover" src="img/Auth_JWT.png" alt="JWT Authentication System preview" />
               <div class="fp-card-icon">🔐</div>
               <div class="fp-card-type">Full-Stack App</div>
-              <div class="fp-card-title">JWT Authentication System</div>
+              <div class="fp-card-title">
+                <a href="https://frontend-five-mu-62.vercel.app/login" style="text-decoration: none; color: white;" target="_blank">
+                  JWT Authentication System ↗
+                </a>
+              </div>
               <p class="fp-card-desc">End-to-end auth flow: JWT issuance/refresh, bcrypt password hashing, and
                 protected routes on both frontend and API.</p>
               <div class="fp-tags">
@@ -1907,16 +1936,16 @@
                 <span class="fp-tag">MongoDB</span>
               </div>
               <div class="fp-btns">
-                <a href="https://github.com" target="_blank" class="fp-btn-gh">⌥ GitHub</a>
+                <!-- <a href="https://github.com" target="_blank" class="fp-btn-gh">⌥ GitHub</a> -->
                 <a href="https://frontend-five-mu-62.vercel.app/login" target="_blank" class="fp-btn-demo">↗ Live Demo</a>
               </div>
             </div>
           </div>
 
           <!-- Shipping Rate App -->
-          <div class="cf-card">
+          <!-- <div class="cf-card">
             <div class="cf-card-body">
-              <!-- <img class="fp-card-cover" src="img/shipping-rate-cover.jpg" alt="Shipping Rate Calculator preview" /> -->
+              <img class="fp-card-cover" src="img/shipping-rate-cover.jpg" alt="Shipping Rate Calculator preview" />
               <div class="fp-card-icon">📦</div>
               <div class="fp-card-type">Full-Stack App</div>
               <div class="fp-card-title">Shipping Rate Calculator</div>
@@ -1932,7 +1961,7 @@
                 <a href="#" target="_blank" class="fp-btn-demo">↗ Live Demo</a>
               </div>
             </div>
-          </div>
+          </div> -->
 
         </div><!-- /cf-stage -->
 
@@ -1995,7 +2024,7 @@
             </div>
           </div>
           <div class="c-item">
-            <a href="file/Thamil Alagan R.pdf" target="_blank" class="btn-p"
+            <a href="file/thamil-alagan-FullStack-web-developer-resume.pdf" target="_blank" class="btn-p"
               download="Thamil Alagan R - Resume">Download Resume</a>
           </div>
         </div>
